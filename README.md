@@ -15,7 +15,9 @@
   <a href="#open-source-components">Open source components</a>
 </p>
 
-<br>
+<p align="center">
+  Built by video editor <a href="https://www.instagram.com/kirilleditor/">@kirilleditor</a> · 21K&nbsp;followers&nbsp;on&nbsp;Instagram
+</p>
 
 ## ClodexCut
 
