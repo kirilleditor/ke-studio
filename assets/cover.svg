@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">KE Studio</title>
+  <desc id="desc">Tools for video editors and content creators on Windows and macOS, shown beside an abstract editing timeline</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A0A0C"/>
+      <stop offset="0.6" stop-color="#111216"/>
+      <stop offset="1" stop-color="#0B0B0E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1130 228) scale(540 300)">
+      <stop offset="0" stop-color="#C6DCE9" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#8FA9BD" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#8FA9BD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="960" y1="196" x2="1332" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4F9FC"/>
+      <stop offset="1" stop-color="#B5D0E1"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="750" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#FFFFFF"/>
+      <stop offset="0.76" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edges" maskUnits="userSpaceOnUse" x="750" y="0" width="850" height="420">
+      <rect x="750" width="850" height="420" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="card">
+      <rect width="1600" height="420" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1600" height="420" fill="url(#bg)"/>
+    <rect width="1600" height="420" fill="url(#glow)"/>
+
+    <g mask="url(#edges)">
+      <!-- Ruler -->
+      <g fill="none" stroke="#FFFFFF">
+        <path d="M760 92H1600" stroke-width="7" stroke-opacity="0.22" stroke-dasharray="1.5 14.5"/>
+        <path d="M760 89H1600" stroke-width="14" stroke-opacity="0.35" stroke-dasharray="1.5 78.5"/>
+      </g>
+
+      <!-- Clips -->
+      <g fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.16">
+        <rect x="850.5" y="118.5" width="275" height="63" rx="13"/>
+        <rect x="1134.5" y="118.5" width="325" height="63" rx="13"/>
+        <rect x="1468.5" y="118.5" width="180" height="63" rx="13"/>
+        <rect x="768.5" y="196.5" width="183" height="63" rx="13"/>
+        <rect x="1340.5" y="196.5" width="300" height="63" rx="13"/>
+        <rect x="900.5" y="274.5" width="159" height="63" rx="13"/>
+        <rect x="1068.5" y="274.5" width="231" height="63" rx="13"/>
+        <rect x="1308.5" y="274.5" width="330" height="63" rx="13"/>
+      </g>
+
+      <!-- Script lines -->
+      <path d="M876 138H1010M876 150H1070M876 162H968" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Easing curve -->
+      <path d="M1170 164C1270 164 1324 136 1424 136" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3" stroke-linecap="round"/>
+      <path d="M1170 157l7 7-7 7-7-7zM1424 129l7 7-7 7-7-7z" fill="#FFFFFF"/>
+
+      <!-- Voice -->
+      <rect x="960" y="196" width="372" height="64" rx="13" fill="url(#ice)"/>
+      <g fill="none" stroke="#111418" stroke-width="4" stroke-linecap="round">
+        <path d="M984 225V231M996 220V236M1008 213V243M1020 218V238M1032 209V247M1044 215V241M1056 222V234M1068 217V239M1080 210V246M1092 214V242M1104 220V236M1116 224V232"/>
+        <path stroke-opacity="0.34" d="M1140 219V237M1152 211V245M1164 215V241M1176 208V248M1188 217V239M1200 223V233M1212 218V238M1224 212V244M1236 209V247M1248 216V240M1260 221V235M1272 214V242M1284 219V237M1296 223V233M1308 225V231"/>
+      </g>
+
+      <!-- Download progress -->
+      <g fill="none" stroke-width="4" stroke-linecap="round">
+        <path d="M926 306H1034" stroke="#FFFFFF" stroke-opacity="0.2"/>
+        <path d="M926 306H992" stroke="#C6DCE9"/>
+      </g>
+
+      <!-- Switch -->
+      <rect x="1230" y="294" width="44" height="24" rx="12" fill="#C6DCE9"/>
+      <circle cx="1262" cy="306" r="9" fill="#111418"/>
+
+      <!-- Frames -->
+      <path d="M1356.5 275V337M1404.5 275V337M1452.5 275V337M1500.5 275V337M1548.5 275V337" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    </g>
+
+    <!-- Playhead -->
+    <path d="M1130 88V362" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M1123 68H1137Q1140 68 1140 71V82L1130 92L1120 82V71Q1120 68 1123 68Z" fill="#FFFFFF"/>
+
+    <!-- Typography -->
+    <g font-family="'DejaVu Sans', Verdana, sans-serif">
+      <text x="92" y="175" font-size="104" font-weight="700" letter-spacing="-3" fill="#FFFFFF">KE Studio</text>
+      <text x="98" y="231" font-size="34" fill="#D5DAE0">Tools for video editors<tspan x="98" dy="42">and content creators</tspan></text>
+      <text x="98" y="323" font-size="24" fill="#8D949E">Windows and macOS</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1599" height="419" rx="27.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  </g>
+</svg>
